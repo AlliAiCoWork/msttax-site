@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Document Upload — Main Street Tax &amp; Accounting</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#123b2a;--green-2:#1c5a40;--cream:#faf7f0;--ink:#1a2420;--gold:#c9a24b;--gold-soft:#f0e3c4;--muted:#5b6b63;--white:#fff;--radius:14px;--shadow:0 10px 30px rgba(18,59,42,.10)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;min-height:100vh}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+header{background:rgba(250,247,240,.92);border-bottom:1px solid rgba(18,59,42,.08);padding:14px 0}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:19px;color:var(--green);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .mark{width:32px;height:32px;border-radius:8px;display:block}
+h1{font-family:'Fraunces',serif;color:var(--green);font-size:clamp(26px,4.5vw,34px);margin:34px 0 8px}
+.sub{color:var(--muted);margin-bottom:24px}
+.card{background:var(--white);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);border:1px solid rgba(18,59,42,.06);margin-bottom:40px}
+label{display:block;font-size:13.5px;font-weight:600;color:var(--green);margin:15px 0 5px}
+input{width:100%;padding:11px 13px;border:1.5px solid #dfe6e0;border-radius:10px;font-family:inherit;font-size:15px;background:#fcfcfa}
+input:focus{outline:none;border-color:var(--green-2)}
+.drop{margin-top:20px;border:2px dashed #c9d2ca;border-radius:12px;padding:34px 20px;text-align:center;color:var(--muted);cursor:pointer;transition:border-color .2s, background .2s}
+.drop.hover,.drop:hover{border-color:var(--gold);background:#fdfaf2}
+.drop b{color:var(--green)}
+#filelist{margin-top:14px;font-size:14px}
+#filelist div{display:flex;justify-content:space-between;gap:10px;padding:7px 10px;border-radius:8px;background:#f7f5ee;margin-bottom:6px}
+#filelist .st{color:var(--muted);white-space:nowrap}
+#filelist .st.ok{color:#155937;font-weight:600}
+#filelist .st.err{color:#8a3c22;font-weight:600}
+.btn{width:100%;margin-top:20px;padding:14px;border-radius:999px;font-weight:600;border:0;cursor:pointer;font-size:16px;background:var(--gold);color:#20301f;font-family:inherit}
+.btn:disabled{opacity:.6;cursor:default}
+.notice{background:var(--gold-soft);border-radius:10px;padding:12px 15px;font-size:13.5px;color:#6d5518;margin-top:18px}
+#status{margin-top:16px;padding:13px;border-radius:10px;font-size:14.5px;display:none}
+#status.ok{display:block;background:#e8f3ec;color:#155937;border:1px solid #bcdcc8}
+#status.err{display:block;background:#fbeeea;color:#8a3c22;border:1px solid #ecc9bc}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:20px 0 36px}
+footer a{color:var(--green-2)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><img class="mark" src="/logo-mark.svg" alt="" width="32" height="32">Main Street Tax &amp; Accounting</a></div></header>
+<div class="wrap">
+  <h1>Secure document upload</h1>
+  <p class="sub">Send us your tax documents, statements, and prior returns. Files go straight to your private client folder over an encrypted connection — never by text or email.</p>
+  <div class="card">
+    <label>Your name *</label><input id="client" autocomplete="name" placeholder="First and last name">
+    <label>Mobile number on file *</label><input id="phone" type="tel" autocomplete="tel" placeholder="(480) 555-1234">
+    <div class="drop" id="drop"><b>Tap to choose files</b> or drag &amp; drop here<br><span style="font-size:13px">PDF, photos (JPG/PNG/HEIC), spreadsheets — up to 25&nbsp;MB each</span></div>
+    <input type="file" id="picker" multiple style="display:none" accept=".pdf,.jpg,.jpeg,.png,.heic,.csv,.xls,.xlsx,.doc,.docx,.qbo,.txt">
+    <div id="filelist"></div>
+    <button class="btn" id="send" disabled>Upload documents</button>
+    <div id="status" role="status"></div>
+    <div class="notice">Snap clear photos of paper documents right from your phone. Questions? Text <a href="sms:+14808969996">(480) 896-9996</a>.</div>
+  </div>
+</div>
+<footer>Main Street Tax &amp; Accounting · Main Street DAO LLC · <a href="/">back to site</a></footer>
+<script>
+(function(){
+  var drop=document.getElementById('drop'),picker=document.getElementById('picker'),
+      list=document.getElementById('filelist'),send=document.getElementById('send'),
+      status=document.getElementById('status'),files=[];
+  var MAX=25*1024*1024;
+  function render(){
+    list.innerHTML='';
+    files.forEach(function(f){
+      var d=document.createElement('div');
+      var n=document.createElement('span');n.textContent=f.file.name+' ('+Math.round(f.file.size/1024)+' KB)';
+      var s=document.createElement('span');s.className='st '+(f.state==='done'?'ok':f.state==='error'?'err':'');
+      s.textContent=f.state==='done'?'✓ uploaded':f.state==='error'?'failed':f.state==='uploading'?'uploading…':'ready';
+      d.appendChild(n);d.appendChild(s);list.appendChild(d);
+    });
+    send.disabled=files.filter(function(f){return f.state==='ready'||f.state==='error'}).length===0;
+  }
+  function add(fl){
+    [].slice.call(fl).forEach(function(f){
+      if(f.size>MAX){status.className='err';status.textContent=f.name+' is over 25 MB — text us and we\'ll take it another way.';return;}
+      files.push({file:f,state:'ready'});
+    });
+    render();
+  }
+  drop.addEventListener('click',function(){picker.click()});
+  picker.addEventListener('change',function(){add(picker.files);picker.value='';});
+  ['dragover','dragenter'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add('hover')})});
+  ['dragleave','drop'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove('hover')})});
+  drop.addEventListener('drop',function(e){add(e.dataTransfer.files)});
+  function uploadOne(f){
+    var fd=new FormData();
+    fd.append('client',document.getElementById('client').value.trim());
+    fd.append('phone',document.getElementById('phone').value.trim());
+    fd.append('file',f.file);
+    f.state='uploading';render();
+    return fetch('https://n8n.dev.quantumos.ai/webhook/mainstreet-upload',{method:'POST',body:fd})
+      .then(function(r){return r.json().catch(function(){return{}})})
+      .then(function(d){f.state=(d&&d.ok)?'done':'error';})
+      .catch(function(){f.state='error';})
+      .then(render);
+  }
+  send.addEventListener('click',function(){
+    status.className='';status.textContent='';
+    var client=document.getElementById('client').value.trim(),phone=document.getElementById('phone').value.trim();
+    if(!client||!phone){status.className='err';status.textContent='Add your name and the mobile number we have on file first.';return;}
+    var todo=files.filter(function(f){return f.state==='ready'||f.state==='error'});
+    if(!todo.length)return;
+    send.disabled=true;send.textContent='Uploading…';
+    todo.reduce(function(p,f){return p.then(function(){return uploadOne(f)})},Promise.resolve())
+    .then(function(){
+      var fails=files.filter(function(f){return f.state==='error'}).length;
+      if(fails){status.className='err';status.textContent=fails+' file(s) failed — try again, or text (480) 896-9996.';}
+      else{status.className='ok';status.textContent='All set — your documents are in. We\'ll text you to confirm.';}
+      send.textContent='Upload documents';send.disabled=false;render();
+    });
+  });
+})();
+</script>
+</body>
+</html>

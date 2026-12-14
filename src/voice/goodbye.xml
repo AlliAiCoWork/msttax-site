@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="Polly.Joanna-Neural">Thank you. We've got your message and will be in touch soon. Have a great day.</Say>
+  <Hangup/>
+</Response>

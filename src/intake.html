@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Client Intake — Main Street Tax &amp; Accounting</title>
+<meta name="description" content="New client intake for Main Street Tax & Accounting. Takes about 3 minutes — 100% virtual, serving all 50 states.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#123b2a;--green-2:#1c5a40;--cream:#faf7f0;--ink:#1a2420;--gold:#c9a24b;--gold-soft:#f0e3c4;--muted:#5b6b63;--white:#fff;--radius:14px;--shadow:0 10px 30px rgba(18,59,42,.10)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{background:rgba(250,247,240,.92);border-bottom:1px solid rgba(18,59,42,.08);padding:14px 0}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:19px;color:var(--green);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .mark{width:32px;height:32px;border-radius:8px;display:block}
+h1{font-family:'Fraunces',serif;color:var(--green);font-size:clamp(26px,4.5vw,36px);margin:34px 0 8px}
+.sub{color:var(--muted);margin-bottom:26px}
+.progress{display:flex;gap:8px;margin-bottom:24px}
+.progress span{flex:1;height:6px;border-radius:99px;background:#e2e0d6;transition:background .3s}
+.progress span.on{background:var(--gold)}
+.card{background:var(--white);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);border:1px solid rgba(18,59,42,.06);margin-bottom:40px}
+h2{font-family:'Fraunces',serif;color:var(--green);font-size:21px;margin-bottom:4px}
+.hint{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+label{display:block;font-size:13.5px;font-weight:600;color:var(--green);margin:15px 0 5px}
+input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #dfe6e0;border-radius:10px;font-family:inherit;font-size:15px;background:#fcfcfa}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green-2)}
+textarea{min-height:80px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+@media(max-width:560px){.checks{grid-template-columns:1fr}}
+.chk{display:flex;gap:9px;align-items:flex-start;background:#f7f5ee;border:1.5px solid #e6e3d8;border-radius:10px;padding:10px 12px;cursor:pointer;font-size:14px}
+.chk input{width:auto;margin-top:3px}
+.chk:has(input:checked){border-color:var(--gold);background:var(--gold-soft)}
+.btnrow{display:flex;justify-content:space-between;gap:12px;margin-top:26px}
+.btn{padding:13px 26px;border-radius:999px;font-weight:600;border:0;cursor:pointer;font-size:15.5px;font-family:inherit}
+.btn-primary{background:var(--green);color:#fff}
+.btn-back{background:transparent;color:var(--green);border:2px solid #d8dcd4}
+.btn-gold{background:var(--gold);color:#20301f}
+.step{display:none}
+.step.on{display:block}
+.notice{background:var(--gold-soft);border-radius:10px;padding:12px 15px;font-size:13.5px;color:#6d5518;margin-top:16px}
+#status{margin-top:16px;padding:14px;border-radius:10px;font-size:14.5px;display:none}
+#status.ok{display:block;background:#e8f3ec;color:#155937;border:1px solid #bcdcc8}
+#status.err{display:block;background:#fbeeea;color:#8a3c22;border:1px solid #ecc9bc}
+.hp{position:absolute;left:-9999px;opacity:0}
+.done{display:none;text-align:center;padding:40px 10px}
+.done h2{font-size:26px}
+.done p{color:var(--muted);margin-top:10px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:20px 0 36px}
+footer a{color:var(--green-2)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><img class="mark" src="/logo-mark.svg" alt="" width="32" height="32">Main Street Tax &amp; Accounting</a></div></header>
+<div class="wrap">
+  <h1>New client intake</h1>
+  <p class="sub">About 3 minutes. Answer what you can — we'll fill gaps together by text. <b>Never</b> put SSNs, EINs, or account numbers in this form; those go through your secure portal after onboarding.</p>
+  <div class="progress" id="prog"><span class="on"></span><span></span><span></span><span></span></div>
+  <form id="intake" class="card" novalidate>
+    <div class="step on" data-step="1">
+      <h2>1 · You</h2>
+      <p class="hint">How we reach you.</p>
+      <div class="row2">
+        <div><label>First name *</label><input name="firstName" autocomplete="given-name" required></div>
+        <div><label>Last name *</label><input name="lastName" autocomplete="family-name" required></div>
+      </div>
+      <div class="row2">
+        <div><label>Mobile number *</label><input name="phone" type="tel" autocomplete="tel" placeholder="(480) 555-1234" required></div>
+        <div><label>Email *</label><input name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label>Preferred contact</label>
+      <select name="preferredContact"><option value="text">Text me</option><option value="call">Call me</option><option value="email">Email me</option></select>
+      <div class="row2">
+        <div><label>Street address</label><input name="address" autocomplete="street-address"></div>
+        <div><label>City</label><input name="city" autocomplete="address-level2"></div>
+      </div>
+      <div class="row2">
+        <div><label>State</label><input name="state" autocomplete="address-level1" placeholder="AZ"></div>
+        <div><label>ZIP</label><input name="zip" autocomplete="postal-code"></div>
+      </div>
+    </div>
+    <div class="step" data-step="2">
+      <h2>2 · What you need</h2>
+      <p class="hint">Check everything that applies.</p>
+      <div class="checks">
+        <label class="chk"><input type="checkbox" name="services" value="monthly-bookkeeping"> Monthly bookkeeping — $300/mo flat, QuickBooks included</label>
+        <label class="chk"><input type="checkbox" name="services" value="personal-tax-return"> Personal tax return</label>
+        <label class="chk"><input type="checkbox" name="services" value="business-tax-return"> Business tax return</label>
+        <label class="chk"><input type="checkbox" name="services" value="quickbooks-cleanup"> QuickBooks cleanup / catch-up ($100/hr)</label>
+        <label class="chk"><input type="checkbox" name="services" value="offshore-asset-protection"> Offshore company, banking or asset protection</label>
+        <label class="chk"><input type="checkbox" name="services" value="not-sure"> Not sure — advise me</label>
+      </div>
+      <label>How urgent is this?</label>
+      <select name="urgency">
+        <option value="just-planning">Just planning ahead</option>
+        <option value="this-month">Need it handled this month</option>
+        <option value="asap">ASAP — I'm behind</option>
+        <option value="deadline">There's a deadline or notice involved</option>
+      </select>
+      <label>Filing status (for tax returns)</label>
+      <select name="filingStatus">
+        <option value="">— skip —</option><option>single</option><option>married filing jointly</option><option>married filing separately</option><option>head of household</option><option>widow(er)</option>
+      </select>
+      <div class="row2">
+        <div><label>Spouse name (if filing jointly)</label><input name="spouseName"></div>
+        <div><label>Dependents (names &amp; ages, or count)</label><input name="dependents" placeholder="e.g. 2 — ages 6 and 9"></div>
+      </div>
+      <label>Where your income comes from</label>
+      <div class="checks">
+        <label class="chk"><input type="checkbox" name="incomeTypes" value="w2"> W-2 job(s)</label>
+        <label class="chk"><input type="checkbox" name="incomeTypes" value="self-employed-1099"> Self-employed / 1099</label>
+        <label class="chk"><input type="checkbox" name="incomeTypes" value="business-owner"> Business owner</label>
+        <label class="chk"><input type="checkbox" name="incomeTypes" value="rental"> Rental property</label>
+        <label class="chk"><input type="checkbox" name="incomeTypes" value="investments"> Investments / crypto</label>
+        <label class="chk"><input type="checkbox" name="incomeTypes" value="retirement"> Retirement / Social Security</label>
+      </div>
+    </div>
+    <div class="step" data-step="3">
+      <h2>3 · Your business</h2>
+      <p class="hint">Skip anything that doesn't apply — personal-only clients can hit Next.</p>
+      <div class="row2">
+        <div><label>Business name</label><input name="business"></div>
+        <div><label>Entity type</label>
+          <select name="entityType"><option value="">— select —</option><option>sole proprietor</option><option>LLC (single member)</option><option>LLC (multi-member)</option><option>S-corp</option><option>C-corp</option><option>partnership</option><option>nonprofit</option></select>
+        </div>
+      </div>
+      <div class="row2">
+        <div><label>Year started</label><input name="yearStarted" placeholder="2021"></div>
+        <div><label>State registered</label><input name="businessState" placeholder="AZ"></div>
+      </div>
+      <label>What the business does</label><input name="businessDesc" placeholder="e.g. residential landscaping, 2 crews">
+      <div class="row2">
+        <div><label>Transactions per month (bank + card, roughly)</label>
+          <select name="monthlyTxns"><option value="">— select —</option><option>under 50</option><option>50–150</option><option>150–300</option><option>300–600</option><option>600+</option></select>
+        </div>
+        <div><label>Bank accounts + credit cards (how many)</label>
+          <select name="accounts"><option value="">— select —</option><option>1</option><option>2–3</option><option>4–6</option><option>7+</option></select>
+        </div>
+      </div>
+      <div class="row2">
+        <div><label>Current bookkeeping</label>
+          <select name="bookkeepingSystem"><option value="">— select —</option><option>QuickBooks Online</option><option>QuickBooks Desktop</option><option>spreadsheet</option><option>another app</option><option>shoebox / nothing yet</option></select>
+        </div>
+        <div><label>W-2 employees / 1099 contractors</label>
+          <div class="row2"><input name="employees" placeholder="employees"><input name="contractors" placeholder="contractors"></div>
+        </div>
+      </div>
+    </div>
+    <div class="step" data-step="4">
+      <h2>4 · History &amp; wrap-up</h2>
+      <div class="row2">
+        <div><label>Last year you filed</label><input name="lastFiledYear" placeholder="2025"></div>
+        <div><label>Who prepared it</label><input name="priorPreparer" placeholder="self / H&R Block / CPA name"></div>
+      </div>
+      <div class="row2">
+        <div><label>Any unfiled years?</label><input name="unfiledYears" placeholder="e.g. 2023, 2024 — or none"></div>
+        <div><label>Any IRS or state notices?</label><input name="irsNotices" placeholder="none / describe briefly"></div>
+      </div>
+      <label>Documents you already have handy</label>
+      <div class="checks">
+        <label class="chk"><input type="checkbox" name="docsReady" value="prior-return"> Last year's return</label>
+        <label class="chk"><input type="checkbox" name="docsReady" value="w2s-1099s"> W-2s / 1099s</label>
+        <label class="chk"><input type="checkbox" name="docsReady" value="bank-statements"> Bank statements</label>
+        <label class="chk"><input type="checkbox" name="docsReady" value="pl-statement"> P&amp;L / financials</label>
+        <label class="chk"><input type="checkbox" name="docsReady" value="quickbooks-access"> QuickBooks access</label>
+        <label class="chk"><input type="checkbox" name="docsReady" value="nothing-yet"> Nothing yet — help me gather</label>
+      </div>
+      <label>How did you hear about us?</label><input name="hearAbout" placeholder="Google, referral, social…">
+      <label>Anything else we should know?</label><textarea name="notes" placeholder="Deadlines, worries, weird situations — we've seen it all."></textarea>
+      <label class="chk" style="margin-top:16px"><input type="checkbox" name="consent" value="yes"> It's OK to contact me by text, call, or email about my intake. *</label>
+      <div class="notice">Reminder: don't include SSNs, EINs, or account numbers here. You'll get a secure upload link for those right after onboarding.</div>
+      <div id="status" role="status"></div>
+    </div>
+    <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off">
+    <div class="btnrow">
+      <button type="button" class="btn btn-back" id="back" style="visibility:hidden">Back</button>
+      <button type="button" class="btn btn-primary" id="next">Next</button>
+      <button type="submit" class="btn btn-gold" id="submit" style="display:none">Submit intake</button>
+    </div>
+  </form>
+  <div class="done card" id="done">
+    <h2>You're in. 🎉</h2>
+    <p>We got your intake and we'll text you back — usually the same day — with your quote and secure upload link.</p>
+    <p style="margin-top:14px">Need us sooner? Text <a href="sms:+14808969996"><b>(480) 896-9996</b></a>.</p>
+  </div>
+</div>
+<footer>Main Street Tax &amp; Accounting · Main Street DAO LLC · <a href="sms:+14808969996">(480) 896-9996</a> · <a href="/">back to site</a></footer>
+<script>
+(function(){
+  var form=document.getElementById('intake'),steps=[].slice.call(document.querySelectorAll('.step')),
+      prog=[].slice.call(document.querySelectorAll('#prog span')),
+      back=document.getElementById('back'),next=document.getElementById('next'),
+      submit=document.getElementById('submit'),status=document.getElementById('status'),cur=0;
+  function show(i){
+    cur=i;
+    steps.forEach(function(s,j){s.classList.toggle('on',j===i)});
+    prog.forEach(function(p,j){p.classList.toggle('on',j<=i)});
+    back.style.visibility=i===0?'hidden':'visible';
+    next.style.display=i===steps.length-1?'none':'inline-block';
+    submit.style.display=i===steps.length-1?'inline-block':'none';
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function validStep1(){
+    var f=form.elements;
+    if(!f.firstName.value.trim()||!f.lastName.value.trim()||!f.phone.value.trim()||!f.email.value.trim()){
+      alert('Please fill in your name, mobile number, and email first.');return false;
+    }
+    return true;
+  }
+  next.addEventListener('click',function(){ if(cur===0&&!validStep1())return; show(Math.min(cur+1,steps.length-1)); });
+  back.addEventListener('click',function(){ show(Math.max(cur-1,0)); });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    status.className='';status.textContent='';
+    if(form.elements.company_website.value){return;}
+    if(!form.elements.consent.checked){status.className='err';status.textContent='Please check the consent box so we can legally reply to you.';return;}
+    var fd=new FormData(form),data={};
+    fd.forEach(function(v,k){
+      if(k==='company_website')return;
+      if(data[k]!==undefined){ if(!Array.isArray(data[k]))data[k]=[data[k]]; data[k].push(v); }
+      else data[k]=v;
+    });
+    ['services','incomeTypes','docsReady'].forEach(function(k){ if(data[k]&&!Array.isArray(data[k]))data[k]=[data[k]]; });
+    data.consent=true; data.source='intake-form';
+    submit.disabled=true;submit.textContent='Sending…';
+    fetch('https://n8n.dev.quantumos.ai/webhook/mainstreet-intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+    .then(function(r){return r.json().catch(function(){return{}})})
+    .then(function(d){
+      if(d&&d.ok){ form.style.display='none';document.getElementById('prog').style.display='none';document.getElementById('done').style.display='block';window.scrollTo({top:0}); }
+      else{throw new Error('bad');}
+    })
+    .catch(function(){ status.className='err';status.textContent="That didn't go through. Text us at (480) 896-9996 and we'll finish by text."; })
+    .finally(function(){ submit.disabled=false;submit.textContent='Submit intake'; });
+  });
+})();
+</script>
+</body>
+</html>

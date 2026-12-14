@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Pause length="1"/>
+  <Say voice="Polly.Joanna-Neural">Thank you for calling Main Street Tax and Accounting, your virtual bookkeeping and tax preparation team. We're helping other clients right now, so please leave your name, your phone number, and a short message after the tone, and we'll get back to you as soon as possible. For the fastest reply, you can also text us at this same number, 4 8 0, 8 9 6, 9 9 9 6.</Say>
+  <Record maxLength="120" timeout="6" playBeep="true" finishOnKey="#" trim="trim-silence" transcribe="true" recordingStatusCallback="https://n8n.dev.quantumos.ai/webhook/mainstreet-voicemail" recordingStatusCallbackMethod="POST" transcribeCallback="https://n8n.dev.quantumos.ai/webhook/mainstreet-voicemail" action="/voice/goodbye.xml" method="GET"/>
+  <Say voice="Polly.Joanna-Neural">We didn't catch a message. Please call back or text us anytime. Goodbye.</Say>
+  <Hangup/>
+</Response>
