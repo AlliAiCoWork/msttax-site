@@ -88,6 +88,7 @@ form .btn{width:100%;margin-top:22px}
 #form-status.ok{display:block;background:#e8f3ec;color:#155937;border:1px solid #bcdcc8}
 #form-status.err{display:block;background:#fbeeea;color:#8a3c22;border:1px solid #ecc9bc}
 .hp{position:absolute;left:-9999px;opacity:0}
+.booking-embed{background:#fff;border-radius:14px;overflow:hidden}
 footer{background:#0e2b1f;color:#9db8ab;padding:38px 0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:#d8c58c;text-decoration:none}
@@ -209,38 +210,15 @@ footer a{color:#d8c58c;text-decoration:none}
 
 <section id="start" style="padding-top:0">
   <div class="wrap">
-    <div class="form-wrap">
-      <div class="sec-head" style="margin-bottom:0">
-        <span class="kicker">Get started</span>
-        <h2>Get a free quote today</h2>
-        <p>Tell us a little about what you need and we'll text you back — usually the same day. Or skip the form entirely and text <a href="sms:+14808969996"><b>(480) 896-9996</b></a>.</p>
-      </div>
-      <form id="lead-form" novalidate>
-        <label for="f-name">Your name *</label>
-        <input id="f-name" name="name" type="text" autocomplete="name" required>
-        <label for="f-business">Business name (if any)</label>
-        <input id="f-business" name="business" type="text" autocomplete="organization">
-        <label for="f-phone">Mobile number *</label>
-        <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(480) 555-1234" required>
-        <label for="f-email">Email</label>
-        <input id="f-email" name="email" type="email" autocomplete="email">
-        <label for="f-service">What do you need help with?</label>
-        <select id="f-service" name="service">
-          <option value="monthly-bookkeeping">Monthly bookkeeping ($300/mo)</option>
-          <option value="business-tax-return">Business tax return (free quote by text)</option>
-          <option value="personal-tax-return">Personal tax return ($250 simple / $350 with Schedule C, F or E)</option>
-          <option value="quickbooks-cleanup">QuickBooks cleanup / catch-up</option>
-          <option value="offshore-asset-protection">Offshore company, banking or asset protection</option>
-          <option value="not-sure">Not sure yet — let's talk</option>
-        </select>
-        <label for="f-message">Anything we should know?</label>
-        <textarea id="f-message" name="message" placeholder="e.g. LLC, about 200 transactions a month, 8 months behind on the books…"></textarea>
-        <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off">
-        <button class="btn btn-gold" type="submit" id="submit-btn">Send — get my quote</button>
-        <div id="form-status" role="status"></div>
-        <p class="form-note">We'll only use this to reply about your quote. No spam, no lists.</p>
-      </form>
+    <div class="sec-head">
+      <span class="kicker">Get started</span>
+      <h2>Get a free quote today</h2>
+      <p>Pick a time for a free 15-minute call about your taxes or your books. Rather not book a call? Text <a href="sms:+14808969996"><b>(480) 896-9996</b></a> and we'll answer there.</p>
     </div>
+    <div class="booking-embed">
+      <iframe src="https://api.leadconnectorhq.com/widget/bookings/get_a_free_quote_today" id="msttax-booking-calendar" title="Book a free 15-minute call with Main Street Tax &amp; Accounting" loading="lazy" scrolling="no" style="width:100%;min-height:760px;border:none;overflow:hidden"></iframe>
+    </div>
+    <p class="form-note">Calendar not loading? <a href="https://api.leadconnectorhq.com/widget/bookings/get_a_free_quote_today" target="_blank" rel="noopener">Open the booking page</a> or text us at (480) 896-9996.</p>
   </div>
 </section>
 
@@ -251,55 +229,6 @@ footer a{color:#d8c58c;text-decoration:none}
   </div>
 </footer>
 
-<script>
-(function(){
-  var form = document.getElementById('lead-form');
-  var status = document.getElementById('form-status');
-  var btn = document.getElementById('submit-btn');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    status.className=''; status.textContent='';
-    var hp = form.elements['company_website'].value;
-    if (hp) { return; }
-    var name = form.elements['name'].value.trim();
-    var phone = form.elements['phone'].value.trim();
-    var email = form.elements['email'].value.trim();
-    if (!name || (!phone && !email)) {
-      status.className='err';
-      status.textContent='Please add your name and a mobile number (or email) so we can reach you.';
-      return;
-    }
-    var payload = {
-      name: name,
-      business: form.elements['business'].value.trim(),
-      phone: phone,
-      email: email,
-      service: form.elements['service'].value,
-      message: form.elements['message'].value.trim(),
-      source: 'website'
-    };
-    btn.disabled = true; btn.textContent = 'Sending…';
-    fetch('https://n8n.dev.quantumos.ai/webhook/mainstreet-lead', {
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body: JSON.stringify(payload)
-    }).then(function(r){ return r.json().catch(function(){ return {}; }); })
-    .then(function(d){
-      if (d && d.ok) {
-        form.reset();
-        status.className='ok';
-        status.innerHTML="Got it! We'll text you back shortly — usually the same day. Want to skip ahead? <a href='/intake'>Complete your full intake now</a>.";
-      } else {
-        throw new Error('bad response');
-      }
-    }).catch(function(){
-      status.className='err';
-      status.textContent="Hmm, that didn't go through. Text us directly at (480) 896-9996 and we'll take it from there.";
-    }).finally(function(){
-      btn.disabled = false; btn.textContent = 'Send — get my quote';
-    });
-  });
-})();
-</script>
+<script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
 </body>
 </html>
