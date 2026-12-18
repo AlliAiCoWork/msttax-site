@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Text us | Main Street Tax &amp; Accounting</title>
+<meta name="description" content="Send Main Street Tax &amp; Accounting a question about taxes or bookkeeping at (480) 896-9996.">
+<link rel="icon" href="/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--pine:#123b2a;--leaf:#1c5a40;--paper:#faf7f0;--gold:#c9a24b;--ink:#1a2420;--muted:#52645b;--rule:#dedfd5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+header{border-bottom:1px solid var(--rule)}
+nav,footer{width:min(1080px,92%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{padding:20px 0}a{color:var(--leaf);text-underline-offset:4px}
+.logo,h1,h2{font-family:Fraunces,Georgia,serif;color:var(--pine);font-weight:700}
+.logo,.back,.action,button{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;min-height:44px}
+.logo{font-size:clamp(15px,2vw,21px);line-height:1.18}
+.back{font-size:14px;font-weight:600}
+.back:hover{text-decoration:underline}
+main{flex:1;display:grid;place-items:center;padding:clamp(28px,6vh,90px) 20px}
+article{display:grid;grid-template-columns:1.45fr 1fr;background:white;width:min(960px,100%);box-shadow:0 16px 52px #123b2a12;border-radius:24px;overflow:hidden}
+section{padding:clamp(32px,5vw,64px);align-self:center;min-width:0}
+p,h1,h2{margin:0}
+.label{display:flex;align-items:center;gap:12px;color:var(--leaf);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.label:before{content:"";width:28px;height:3px;background:var(--gold)}
+h1{font-size:clamp(38px,4.55vw,57px);letter-spacing:-.04em;line-height:1.06;margin:22px 0 18px;text-wrap:balance}
+.intro{font-size:17px;color:var(--muted);max-width:39ch}
+.action{margin:27px 0 20px;background:var(--pine);color:white;border-radius:999px;padding:15px 26px;font-weight:600;line-height:1.4}
+.action:hover{background:var(--leaf)}
+.icon{width:21px;height:21px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.action .icon{color:#f0d898}
+.number{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+#phone{color:var(--pine);font-weight:700;font-size:clamp(17px,2vw,21px);user-select:all;white-space:nowrap}
+button{background:none;border:0;padding:0;color:var(--leaf);cursor:pointer;font:600 14px Inter,system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px;gap:6px}
+button .icon{width:17px}
+#status{font-size:14px;color:var(--leaf)}
+.safe{display:flex;align-items:flex-start;gap:10px;border-top:1px solid var(--rule);margin-top:20px;padding-top:20px;font-size:14px;color:var(--muted)}
+.safe .icon{width:17px;color:var(--leaf)}
+aside{background:var(--pine);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:34px 28px;text-align:center;color:#f6f2e8}
+h2{font-size:27px;line-height:1.2;color:white;margin:24px 0 10px}
+aside p{max-width:27ch;font-size:15px;color:#e2eae4}
+.qr{display:block;width:min(231px,100%);height:auto;background:white;border-radius:16px}
+footer{margin:0 auto;padding:20px 0;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+:focus-visible{outline:3px solid #986314;outline-offset:5px}
+[hidden]{display:none}
+@media(max-width:760px){
+nav{padding:12px 0}.back{display:none}main{padding:22px 15px}article{display:block;max-width:515px;border-radius:18px}
+section{padding:30px 23px}aside{display:none}h1{font-size:clamp(34px,9.5vw,46px);margin:16px 0}
+.action{display:flex;width:100%;padding:15px 10px;margin:23px 0 12px}.number{justify-content:center}
+.intro{font-size:16px}footer{flex-wrap:wrap;gap:6px;padding:14px 0}
+}
+@media(max-width:380px){section{padding:24px 16px}.number{gap:0 10px}.logo img{width:29px;height:29px}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main"><a class="logo" href="/"><img src="/logo-mark.svg" alt="" width="34" height="34">Main Street Tax &amp; Accounting</a><a href="/" class="back">← Back to home</a></nav></header>
+<main><article aria-labelledby="title">
+<section>
+<p class="label">Text Main Street</p>
+<h1 id="title">What’s your tax question?</h1>
+<p class="intro">Ask us about your business return, bookkeeping or a quote. Open your messaging app and send us a text.</p>
+<a id="sms" href="sms:+14808969996" class="action"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 19 3 22l1-6a9 9 0 1 1 4 3Z"/><path d="M8 10h8M8 14h5"/></svg>Open Messages</a>
+<div class="number"><span id="phone">(480) 896-9996</span><button hidden id="copy" type="button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>Copy number</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+<p class="safe"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg><span>Keep tax documents and ID numbers out of texts. Ask us for a secure upload link.</span></p>
+</section>
+<aside aria-label="Text from your phone">
+<svg class="qr" viewBox="0 0 33 33" width="231" height="231" role="img" aria-label="QR code to text Main Street at (480) 896-9996" xmlns="http://www.w3.org/2000/svg"><rect width="33" height="33" fill="white"/><path fill="#123b2a" shape-rendering="crispEdges" d="M4 4h7v1h-7zM15 4h2v1h-2zM19 4h2v1h-2zM22 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM18 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h8v1h-8zM22 6h1v1h-1zM24 6h3v1h-3zM28 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM15 7h2v1h-2zM22 7h1v1h-1zM24 7h3v1h-3zM28 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM22 8h1v1h-1zM24 8h3v1h-3zM28 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h2v1h-2zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM28 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h7v1h-7zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h4v1h-4zM5 12h3v1h-3zM9 12h2v1h-2zM14 12h2v1h-2zM17 12h2v1h-2zM26 12h2v1h-2zM4 13h1v1h-1zM7 13h3v1h-3zM11 13h1v1h-1zM13 13h3v1h-3zM21 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM4 14h1v1h-1zM7 14h1v1h-1zM9 14h2v1h-2zM13 14h3v1h-3zM18 14h1v1h-1zM20 14h3v1h-3zM24 14h3v1h-3zM5 15h2v1h-2zM8 15h2v1h-2zM17 15h2v1h-2zM20 15h1v1h-1zM23 15h1v1h-1zM26 15h2v1h-2zM5 16h1v1h-1zM7 16h2v1h-2zM10 16h2v1h-2zM13 16h1v1h-1zM16 16h1v1h-1zM20 16h1v1h-1zM22 16h3v1h-3zM26 16h2v1h-2zM5 17h2v1h-2zM9 17h1v1h-1zM13 17h2v1h-2zM16 17h1v1h-1zM19 17h1v1h-1zM22 17h1v1h-1zM24 17h1v1h-1zM26 17h3v1h-3zM5 18h2v1h-2zM9 18h5v1h-5zM15 18h1v1h-1zM17 18h2v1h-2zM22 18h2v1h-2zM27 18h1v1h-1zM4 19h1v1h-1zM8 19h1v1h-1zM12 19h1v1h-1zM14 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM21 19h2v1h-2zM24 19h2v1h-2zM27 19h1v1h-1zM6 20h2v1h-2zM9 20h2v1h-2zM13 20h4v1h-4zM18 20h7v1h-7zM26 20h2v1h-2zM12 21h5v1h-5zM19 21h2v1h-2zM24 21h1v1h-1zM27 21h2v1h-2zM4 22h7v1h-7zM16 22h2v1h-2zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h3v1h-3zM4 23h1v1h-1zM10 23h1v1h-1zM12 23h3v1h-3zM16 23h2v1h-2zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM4 24h1v1h-1zM6 24h3v1h-3zM10 24h1v1h-1zM13 24h1v1h-1zM16 24h2v1h-2zM20 24h6v1h-6zM4 25h1v1h-1zM6 25h3v1h-3zM10 25h1v1h-1zM12 25h4v1h-4zM22 25h4v1h-4zM27 25h2v1h-2zM4 26h1v1h-1zM6 26h3v1h-3zM10 26h1v1h-1zM12 26h2v1h-2zM16 26h3v1h-3zM20 26h1v1h-1zM22 26h1v1h-1zM24 26h2v1h-2zM27 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM15 27h2v1h-2zM18 27h2v1h-2zM21 27h1v1h-1zM23 27h1v1h-1zM26 27h1v1h-1zM4 28h7v1h-7zM15 28h1v1h-1zM17 28h3v1h-3zM23 28h1v1h-1zM26 28h3v1h-3z"/></svg>
+<h2>Scan to text us</h2>
+<p>Point your phone’s camera at the code, then tap the prompt to start a message.</p>
+</aside>
+</article></main>
+<footer><span>Main Street Tax &amp; Accounting</span><span>Phoenix, AZ · Serving all 50 states</span></footer>
+<script>
+const copyButton=document.getElementById('copy');
+const phone=document.getElementById('phone');
+const feedback=document.getElementById('status');
+copyButton.hidden=false;
+copyButton.addEventListener('click',async()=>{
+  try {
+    await navigator.clipboard.writeText(document.getElementById('sms').getAttribute('href').slice(4));
+    feedback.textContent='Number copied. Paste it into your messaging app.';
+  } catch {
+    const range=document.createRange();
+    range.selectNodeContents(phone);
+    const selection=window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    feedback.textContent='Copy the selected number or enter it in your messaging app.';
+  }
+});
+</script>
+</body></html>
