@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Reconcile Business Bank &amp; Card Statements | Main Street Tax</title>
+<meta name="description" content="Step-by-step bank and credit card reconciliation for small businesses, with a worked example and what to do when business and personal spending get mixed.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://msttax.com/reconcile-business-bank-and-card-statements">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Main Street Tax &amp; Accounting">
+<meta property="og:title" content="How to Reconcile Bank and Card Statements and Keep Personal Spending Separate">
+<meta property="og:description" content="Step-by-step bank and credit card reconciliation for small businesses, with a worked example and what to do when business and personal spending get mixed.">
+<meta property="og:url" content="https://msttax.com/reconcile-business-bank-and-card-statements">
+<meta property="og:image" content="https://msttax.com/logo-mark.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Reconcile Bank and Card Statements and Keep Personal Spending Separate",
+  "description": "Step-by-step bank and credit card reconciliation for small businesses, with a worked example and what to do when business and personal spending get mixed.",
+  "image": "https://msttax.com/logo-mark.png",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://msttax.com/reconcile-business-bank-and-card-statements",
+  "author": {
+    "@type": "Organization",
+    "name": "Main Street Tax & Accounting",
+    "url": "https://msttax.com/"
+  },
+  "publisher": {
+    "@id": "https://msttax.com/#organization",
+    "@type": "Organization",
+    "name": "Main Street Tax & Accounting",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://msttax.com/logo-mark.png"
+    }
+  }
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#123b2a; --green-2:#1c5a40; --cream:#faf7f0; --ink:#1a2420;
+  --gold:#c9a24b; --gold-soft:#f0e3c4; --muted:#5b6b63; --white:#ffffff;
+  --radius:14px; --shadow:0 10px 30px rgba(18,59,42,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green);line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--green-2)}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:0;cursor:pointer;font-size:16px}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+.btn-gold{background:var(--gold);color:#20301f}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(18,59,42,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:var(--green);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .mark{width:34px;height:34px;border-radius:9px;display:block}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.nav-links a:hover{color:var(--green-2)}
+.nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:#fff}
+.nav .btn{padding:10px 20px;font-size:15px}
+@media(max-width:760px){.nav-links a:not(.btn){display:none}}
+footer{background:#0e2b1f;color:#9db8ab;padding:38px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#d8c58c;text-decoration:none}
+.wrap.nav{padding:14px 20px}
+.nav-links a[aria-current]{color:var(--green-2);font-weight:600}
+main{padding:48px 0 72px}
+article{max-width:720px;margin:0 auto}
+.crumb{font-size:14px;color:var(--muted);margin-bottom:16px}
+article h1{font-size:clamp(30px,4.6vw,44px);margin-bottom:12px}
+.by{font-size:14px;color:var(--muted);margin-bottom:28px}
+article h2{font-size:25px;margin:40px 0 12px}
+article h3{font-size:18px;margin:24px 0 8px}
+article p,article li{font-size:17px;line-height:1.7}
+article p{margin-bottom:16px}
+article ul,article ol{margin:0 0 20px;padding-left:24px}
+article li{margin-bottom:8px}
+article ul.check{list-style:none;padding-left:0}
+article ul.check li{position:relative;padding-left:32px}
+article ul.check li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border:2px solid var(--green-2);border-radius:4px;background:#fff}
+.tbl{overflow-x:auto;margin:0 0 20px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border:1px solid #dfe6e0;line-height:1.5}
+th{background:var(--gold-soft);color:var(--green)}
+td.n{text-align:right;white-space:nowrap}
+tr.sum td{font-weight:700}
+.note{background:#fff;border:1px solid rgba(18,59,42,.12);border-radius:var(--radius);padding:22px 24px;margin:28px 0}
+.note p:last-child{margin-bottom:0}
+.cta{background:var(--green);color:#eaf3ee;border-radius:20px;padding:32px 28px;margin:44px 0}
+.cta h2{color:#fff;margin:0 0 10px}
+.cta .btn{margin-top:4px}
+.fine{font-size:14.5px;color:var(--muted)}
+.fine p,article .fine{font-size:14.5px}
+@media(max-width:480px){.nav{gap:10px}.logo{font-size:16px}.nav .btn{padding:10px 14px;font-size:14px;text-align:center}}
+@media print{header,footer,.cta{display:none}body{background:#fff}main{padding:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><img class="mark" src="/logo-mark.svg" alt="" width="34" height="34">Main Street Tax &amp; Accounting</a>
+    <nav class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#how">How it works</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#guides" aria-current="true">Guides</a>
+      <a class="btn btn-primary" href="/#start">Free consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <p class="crumb"><a href="/">Home</a> / <a href="/#guides">Guides</a> / Reconciling accounts</p>
+      <h1>How to Reconcile Bank and Card Statements and Keep Personal Spending Separate</h1>
+      <p class="by">Published December 30, 2026 by Main Street Tax &amp; Accounting</p>
+      <p>Reconciling means checking that your books and your bank agree, and explaining every difference. It's how you catch the fee you never recorded, the sale you entered twice, and the charge that wasn't yours.</p>
+      <p>It works best when the business has its own accounts. If yours are mixed together right now, start with the first section. If they're already separate, skip to the bank steps.</p>
+
+      <h2>Give the business its own accounts</h2>
+      <p><a href="https://www.irs.gov/publications/p583" target="_blank" rel="noopener">IRS Publication 583</a> tells business owners to keep the business account separate from their personal checking account and use it only for business. In practice that means:</p>
+      <ul>
+        <li>One checking account that all business income goes into</li>
+        <li>One card used only for business purchases</li>
+        <li>Paying yourself by moving money to your personal account, then spending from there</li>
+      </ul>
+      <p>That last one matters most. When you buy groceries straight from the business account, someone has to find that purchase and pull it back out of your books later.</p>
+
+      <h3>When something gets mixed anyway</h3>
+      <p>It happens. Record what really took place, and don't delete the transaction to make it go away.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>What happened</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>You bought something personal with the business card</td><td>Keep it out of business expenses. Label it as money taken by the owner, or pay it back and record that.</td></tr>
+          <tr><td>You bought something for the business with a personal card</td><td>Save the receipt and note what it was for. Record it as a business cost the owner paid, or have the business pay you back.</td></tr>
+          <tr><td>One receipt has both kinds of items</td><td>Split it into two amounts and keep the receipt. Next time, ask for two transactions.</td></tr>
+          <tr><td>You put your own money in the business</td><td>Label the deposit as owner money, not a sale.</td></tr>
+          <tr><td>A loan was deposited</td><td>Label it as a loan, not a sale, and keep the loan papers.</td></tr>
+        </tbody>
+      </table></div>
+      <p>How you pay yourself and how these items are recorded depends on how your business is set up. A corporation is handled differently from a sole owner, so ask before you pick a method.</p>
+
+      <h2>How to reconcile a bank account</h2>
+      <p>You need the bank statement for the month, your books for the same dates, and last month's finished reconciliation.</p>
+      <ol>
+        <li><strong>Check the starting point.</strong> The opening balance should match last month's closing balance. If it doesn't, something in an earlier month was changed. Fix that first.</li>
+        <li><strong>Match the deposits.</strong> Tick each one in your books against the statement. List any that the bank hasn't shown yet.</li>
+        <li><strong>Match the money going out.</strong> Do the same for checks, card purchases, transfers and automatic payments. List any that haven't cleared.</li>
+        <li><strong>Add what only the bank knew about.</strong> Record fees, interest and automatic charges that are on the statement but not in your books.</li>
+        <li><strong>Compare the two adjusted balances.</strong> They should be the same. If they are, save the statement and the reconciliation together.</li>
+      </ol>
+
+      <h3>A worked example</h3>
+      <p>These numbers are made up to show the math.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Bank side</th><th>Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Ending balance on the statement</td><td class="n">$4,820.00</td></tr>
+          <tr><td>Plus a deposit made after the statement date</td><td class="n">+ $600.00</td></tr>
+          <tr><td>Minus a check that hasn't cleared</td><td class="n">− $350.00</td></tr>
+          <tr class="sum"><td>Adjusted bank balance</td><td class="n">$5,070.00</td></tr>
+        </tbody>
+      </table></div>
+      <div class="tbl"><table>
+        <thead><tr><th>Your books</th><th>Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Balance in your books</td><td class="n">$5,095.00</td></tr>
+          <tr><td>Minus a bank fee you hadn't recorded</td><td class="n">− $25.00</td></tr>
+          <tr class="sum"><td>Adjusted book balance</td><td class="n">$5,070.00</td></tr>
+        </tbody>
+      </table></div>
+      <p>Both sides come to $5,070.00, so the month is reconciled. The only new entry in your books is the $25.00 fee.</p>
+
+      <h2>What's different about a credit card</h2>
+      <p>The steps are the same, with a few traps:</p>
+      <ul>
+        <li><strong>The balance is money you owe.</strong> A purchase makes it go up, and a payment makes it go down.</li>
+        <li><strong>The card payment isn't a new expense.</strong> You already recorded the purchases. Paying the bill just moves money from checking to the card. If you count both, your expenses are doubled.</li>
+        <li><strong>The statement may not end on the last day of the month.</strong> Use the statement's own dates.</li>
+        <li><strong>Refunds, interest and fees need their own entries.</strong> They're easy to miss because you have no receipt for them.</li>
+      </ul>
+
+      <h2>When it won't match</h2>
+      <p>Work out the exact difference first. It often tells you where to look.</p>
+      <ul>
+        <li><strong>It equals one transaction:</strong> that item is probably missing or entered twice.</li>
+        <li><strong>Half of it equals one transaction:</strong> you may have entered a payment as a deposit, or the other way around.</li>
+        <li><strong>It divides evenly by 9:</strong> two digits may be swapped, such as $54 typed as $45.</li>
+        <li><strong>None of those:</strong> check the opening balance, then look for more than one mistake.</li>
+      </ul>
+      <p>Don't add a mystery entry just to force the balance. It hides the mistake, and you'll meet it again at tax time. If you find a charge you don't recognize, call the bank or card company promptly, because the time you have to dispute it can be limited.</p>
+
+      <h2>A monthly routine that holds up</h2>
+      <ol>
+        <li>Download every statement as soon as it's ready.</li>
+        <li>Match receipts to purchases while you still remember them.</li>
+        <li>Label owner money, loans and transfers between accounts.</li>
+        <li>Reconcile each account, one at a time.</li>
+        <li>Write down open questions and who needs to answer them.</li>
+      </ol>
+      <p>If you're several months behind, begin with the oldest month that isn't reconciled and move forward. Each month depends on the one before it.</p>
+
+      <div class="note">
+        <p><strong>Getting ready for taxes?</strong> Use our <a href="/small-business-year-end-tax-records-checklist">year-end tax records checklist</a> to gather everything else.</p>
+      </div>
+
+      <div class="cta">
+        <h2>Behind, or stuck on a difference?</h2>
+        <p>Tell us which accounts you have and the last month that matched. We'll talk through where to start.</p>
+        <a class="btn btn-gold" href="/#start">Book my free consultation</a>
+      </div>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.irs.gov/publications/p583" target="_blank" rel="noopener">IRS Publication 583: Starting a Business and Keeping Records</a>, including its bank reconciliation steps</li>
+        <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep" target="_blank" rel="noopener">IRS: What kind of records should I keep</a></li>
+      </ul>
+      <p class="fine">This guide is general information, not tax or accounting advice for your business.</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Main Street DAO LLC · Main Street Tax &amp; Accounting<br>Based in Phoenix, AZ — serving all 50 states, 100% virtually.</div>
+    <div><a href="/small-business-year-end-tax-records-checklist">Year-end tax records checklist</a><br><a href="/#start">Book my free consultation →</a></div>
+  </div>
+</footer>
+</body>
+</html>
