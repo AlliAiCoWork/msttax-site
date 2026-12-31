@@ -93,6 +93,13 @@ section{padding:72px 0}
 .card p{color:var(--muted);font-size:15px;flex:1}
 .card .price{margin-top:16px;font-weight:700;color:var(--green);font-size:17px}
 .card .price small{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-top:2px}
+.grp{font-size:24px;margin:0 0 18px}
+.spot{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-bottom:48px}
+.card .cat{font-family:'Inter',system-ui,sans-serif;font-size:14px;line-height:1.4;color:#6d5518;margin-bottom:6px}
+.pick{padding:14px 0}
+.pick+.pick{border-top:1px solid rgba(18,59,42,.12)}
+.pick h5{font-family:'Fraunces',Georgia,serif;color:var(--green);line-height:1.2;font-size:20px;margin-bottom:4px}
+.pick h5 a{display:block;padding:10px 0}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .step{background:var(--white);border-radius:var(--radius);padding:26px;border:1px solid rgba(18,59,42,.06)}
 .step .num{font-family:'Fraunces',serif;font-size:34px;color:var(--gold);font-weight:700}
@@ -246,15 +253,26 @@ footer a{color:#d8c58c;text-decoration:none}
       <span class="kicker">Guides</span>
       <h2>Get your records in order</h2>
     </div>
+    <h3 class="grp">Thinking about getting help? Start here.</h3>
+    <div class="cards spot">
+      <div class="card"><h4 class="cat">Behind on the books</h4>
+        <div class="pick"><h5><a href="/bookkeeping-cleanup-plan-months-behind">Choose a bookkeeping cleanup plan</a></h5><p>Months behind? Work out what kind of fix you need before you start or ask for a price.</p></div>
+      </div>
+      <div class="card"><h4 class="cat">Changing or starting monthly help</h4>
+        <div class="pick"><h5><a href="/switch-bookkeepers-handoff-records-access">Switching bookkeepers</a></h5><p>What to collect, what to compare and when to change the logins.</p></div>
+        <div class="pick"><h5><a href="/monthly-close-packet-for-bookkeeper">Monthly packet for your bookkeeper</a></h5><p>What to send each month, with a cover note you can copy.</p></div>
+      </div>
+      <div class="card"><h4 class="cat">Tax season</h4>
+        <div class="pick"><h5><a href="/what-to-bring-small-business-tax-consultation">What to bring to a tax consultation</a></h5><p>The answers and numbers to have ready, and how to share documents safely.</p></div>
+        <div class="pick"><h5><a href="/small-business-year-end-tax-records-checklist">Year-end tax records checklist</a></h5><p>What to gather before you meet your tax preparer, and how to organize it.</p></div>
+      </div>
+    </div>
+    <h3 class="grp">More guides</h3>
     <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))">
-      <div class="card"><h3><a href="/small-business-year-end-tax-records-checklist">Year-end tax records checklist</a></h3><p>What to gather before you meet your tax preparer, and how to organize it.</p></div>
       <div class="card"><h3><a href="/reconcile-business-bank-and-card-statements">Reconcile bank and card statements</a></h3><p>Match your books to your statements, and keep business and personal spending apart.</p></div>
-      <div class="card"><h3><a href="/bookkeeping-cleanup-plan-months-behind">Choose a bookkeeping cleanup plan</a></h3><p>Months behind? Work out what kind of fix you need before you start or ask for a price.</p></div>
-      <div class="card"><h3><a href="/what-to-bring-small-business-tax-consultation">What to bring to a tax consultation</a></h3><p>The answers and numbers to have ready, and how to share documents safely.</p></div>
       <div class="card"><h3><a href="/independent-contractor-recordkeeping-checklist">Independent contractor records</a></h3><p>What to write down each week, and how to separate what you're paid from what you pay others.</p></div>
       <div class="card"><h3><a href="/service-business-job-income-expenses-cash-flow">Job income and cash flow</a></h3><p>Tie every receipt to a job, and spot a short week before it arrives.</p></div>
       <div class="card"><h3><a href="/organize-estimates-invoices-receipts-deposits">Estimates, invoices and deposits</a></h3><p>Connect the paperwork for each job, so a customer's question takes minutes to answer.</p></div>
-      <div class="card"><h3><a href="/monthly-close-packet-for-bookkeeper">Monthly packet for your bookkeeper</a></h3><p>What to send each month, with a cover note you can copy.</p></div>
       <div class="card"><h3><a href="/organize-equipment-purchase-repair-records">Equipment and repair records</a></h3><p>What to save when you buy, fix or sell something big, before your tax preparer asks.</p></div>
       <div class="card"><h3><a href="/track-sales-tax-separately-from-income">Sales tax vs. income</a></h3><p>Keep the tax you collect out of your sales, and know what you still owe.</p></div>
       <div class="card"><h3><a href="/year-end-inventory-count-cost-records">Year-end inventory count</a></h3><p>What to count on December 31, a sample sheet, and the papers your tax preparer needs.</p></div>
@@ -268,7 +286,6 @@ footer a{color:#d8c58c;text-decoration:none}
       <div class="card"><h3><a href="/customer-deposits-advance-payments-by-job-log">Customer deposits by job</a></h3><p>Know how much of your bank balance still belongs to unfinished work.</p></div>
       <div class="card"><h3><a href="/contractor-payment-summary-by-payment-method-year-end">Contractor payment summary</a></h3><p>One page per contractor, sorted by how you paid, ready for your preparer.</p></div>
       <div class="card"><h3><a href="/first-employee-payroll-records-setup-checklist">First employee records</a></h3><p>The forms, dates and folders to set up before the first payday.</p></div>
-      <div class="card"><h3><a href="/switch-bookkeepers-handoff-records-access">Switching bookkeepers</a></h3><p>What to collect, what to compare and when to change the logins.</p></div>
       <div class="card"><h3><a href="/payroll-tax-liability-account-monthly-reconciliation">Payroll tax balances</a></h3><p>What should be left at month end, and why the books disagree.</p></div>
       <div class="card"><h3><a href="/customer-credits-overpayments-refunds-bookkeeping">Customer credits and refunds</a></h3><p>Overpayments, discounts and refunds, each in the right place.</p></div>
       <div class="card"><h3><a href="/quarterly-estimated-tax-payment-records">Estimated tax payments</a></h3><p>What to gather, what to check and what to save each time you pay.</p></div>
