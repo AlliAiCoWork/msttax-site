@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Match Card Deposits to Sales, Fees &amp; Refunds | Main Street Tax</title>
+<meta name="description" content="Card deposits are often smaller than your sales. See a worked example that keeps sales, fees, refunds and money on the way separate each month.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://msttax.com/reconcile-payment-processor-deposits-fees-refunds">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Main Street Tax &amp; Accounting">
+<meta property="og:title" content="How to Match Payment Processor Deposits to Gross Sales, Fees and Refunds">
+<meta property="og:description" content="Card deposits are often smaller than your sales. See a worked example that keeps sales, fees, refunds and money on the way separate each month.">
+<meta property="og:url" content="https://msttax.com/reconcile-payment-processor-deposits-fees-refunds">
+<meta property="og:image" content="https://msttax.com/logo-mark.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Match Payment Processor Deposits to Gross Sales, Fees and Refunds",
+  "description": "Card deposits are often smaller than your sales. See a worked example that keeps sales, fees, refunds and money on the way separate each month.",
+  "image": "https://msttax.com/logo-mark.png",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "mainEntityOfPage": "https://msttax.com/reconcile-payment-processor-deposits-fees-refunds",
+  "author": {
+    "@type": "Organization",
+    "name": "Main Street Tax & Accounting",
+    "url": "https://msttax.com/"
+  },
+  "publisher": {
+    "@id": "https://msttax.com/#organization",
+    "@type": "Organization",
+    "name": "Main Street Tax & Accounting",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://msttax.com/logo-mark.png"
+    }
+  }
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#123b2a; --green-2:#1c5a40; --cream:#faf7f0; --ink:#1a2420;
+  --gold:#c9a24b; --gold-soft:#f0e3c4; --muted:#5b6b63; --white:#ffffff;
+  --radius:14px; --shadow:0 10px 30px rgba(18,59,42,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green);line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--green-2)}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:0;cursor:pointer;font-size:16px}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+.btn-gold{background:var(--gold);color:#20301f}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(18,59,42,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:var(--green);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .mark{width:34px;height:34px;border-radius:9px;display:block}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.nav-links a:hover{color:var(--green-2)}
+.nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:#fff}
+.nav .btn{padding:10px 20px;font-size:15px}
+@media(max-width:760px){.nav-links a:not(.btn){display:none}}
+footer{background:#0e2b1f;color:#9db8ab;padding:38px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#d8c58c;text-decoration:none}
+.wrap.nav{padding:14px 20px}
+.nav-links a[aria-current]{color:var(--green-2);font-weight:600}
+main{padding:48px 0 72px}
+article{max-width:720px;margin:0 auto}
+.crumb{font-size:14px;color:var(--muted);margin-bottom:16px}
+article h1{font-size:clamp(30px,4.6vw,44px);margin-bottom:12px}
+.by{font-size:14px;color:var(--muted);margin-bottom:28px}
+article h2{font-size:25px;margin:40px 0 12px}
+article h3{font-size:18px;margin:24px 0 8px}
+article p,article li{font-size:17px;line-height:1.7}
+article p{margin-bottom:16px}
+article ul,article ol{margin:0 0 20px;padding-left:24px}
+article li{margin-bottom:8px}
+article ul.check{list-style:none;padding-left:0}
+article ul.check li{position:relative;padding-left:32px}
+article ul.check li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border:2px solid var(--green-2);border-radius:4px;background:#fff}
+.tbl{overflow-x:auto;margin:0 0 20px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border:1px solid #dfe6e0;line-height:1.5}
+th{background:var(--gold-soft);color:var(--green)}
+td.n{text-align:right;white-space:nowrap}
+tr.sum td{font-weight:700}
+.note{background:#fff;border:1px solid rgba(18,59,42,.12);border-radius:var(--radius);padding:22px 24px;margin:28px 0}
+.note p:last-child{margin-bottom:0}
+.cta{background:var(--green);color:#eaf3ee;border-radius:20px;padding:32px 28px;margin:44px 0}
+.cta h2{color:#fff;margin:0 0 10px}
+.cta .btn{margin-top:4px}
+.fine{font-size:14.5px;color:var(--muted)}
+.fine p,article .fine{font-size:14.5px}
+@media(max-width:480px){.nav{gap:10px}.logo{font-size:16px}.nav .btn{padding:10px 14px;font-size:14px;text-align:center}}
+@media print{header,footer,.cta{display:none}body{background:#fff}main{padding:0}}
+@media(max-width:480px){.tight th,.tight td{padding:.5rem .35rem!important;font-size:.8rem!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><img class="mark" src="/logo-mark.svg" alt="" width="34" height="34">Main Street Tax &amp; Accounting</a>
+    <nav class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#how">How it works</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#guides" aria-current="true">Guides</a>
+      <a class="btn btn-primary" href="/#start">Free consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <p class="crumb"><a href="/">Home</a> / <a href="/#guides">Guides</a> / Card deposits and fees</p>
+      <h1>How to Match Payment Processor Deposits to Gross Sales, Fees and Refunds</h1>
+      <p class="by">Published December 31, 2026 by Main Street Tax &amp; Accounting</p>
+      <p>Your card reader says you sold $1,200 on Tuesday. On Thursday the bank shows $1,089. Nothing went missing. The processor took its fee and a customer got a refund before the money reached you.</p>
+      <p>If you write down $1,089 as sales, your bank balance will look right and your books will still be wrong. Here's how to keep all the pieces.</p>
+
+      <h2>One payout is three things</h2>
+      <p>All the figures on this page are made up to show the method. Your fees and refunds will be different.</p>
+      <div class="tbl tight"><table>
+        <thead><tr><th>Example payout</th><th class="n">Amount</th><th>Where it goes in your books</th></tr></thead>
+        <tbody>
+          <tr><td>Card sales</td><td class="n">$1,200</td><td>Sales</td></tr>
+          <tr><td>Refund</td><td class="n">&minus;$75</td><td>Refunds, on their own line</td></tr>
+          <tr><td>Processing fee</td><td class="n">&minus;$36</td><td>Card processing fees</td></tr>
+          <tr class="sum"><td>Bank deposit</td><td class="n">$1,089</td><td>Checking account</td></tr>
+        </tbody>
+      </table></div>
+      <p>Recording only the deposit hides the refund and the fee. You can't see what cards cost you, or notice that refunds are climbing.</p>
+
+      <h2>Use a holding account</h2>
+      <p>Money a customer has paid but the processor hasn't sent you is still yours. It just isn't in your bank. Bookkeepers often give it its own account with a name like "Card payments on the way."</p>
+      <ol>
+        <li>When you make the sale, add the full amount to that account.</li>
+        <li>Take out refunds and fees as they happen.</li>
+        <li>When the deposit lands, move it from that account to checking.</li>
+      </ol>
+      <p>What's left should be money still on its way. If you use two processors, keep one account for each.</p>
+
+      <h2>Check a whole month</h2>
+      <p>Payouts cross month ends. Sales from the last weekend may arrive in the next month, so card sales and bank deposits rarely match, even before fees. This check allows for that:</p>
+      <div class="tbl tight"><table>
+        <thead><tr><th>Example month</th><th class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>On the way at the start of the month</td><td class="n">$600</td></tr>
+          <tr><td>Plus card sales this month</td><td class="n">$10,000</td></tr>
+          <tr><td>Minus refunds</td><td class="n">&minus;$400</td></tr>
+          <tr><td>Minus fees</td><td class="n">&minus;$290</td></tr>
+          <tr><td>Minus deposits that reached the bank</td><td class="n">&minus;$9,060</td></tr>
+          <tr class="sum"><td>Should still be on the way</td><td class="n">$850</td></tr>
+        </tbody>
+      </table></div>
+      <p>Now open the processor's report and find the payouts dated after month end. If they add up to $850, you're done. In this example, someone who booked only the deposits would show $9,060 of sales instead of $10,000.</p>
+
+      <h2>Which report to download</h2>
+      <p>You want three things, by date: sales, refunds and fees. You also need the list of payouts. Names vary, but look for a "payout," "settlement" or "balance" report. A sales summary alone often leaves out the fees.</p>
+      <p>Save the monthly file with the bank statement. If you change processors, download the old reports before you close the account.</p>
+
+      <h2>When it doesn't match</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>What you see</th><th>What to check</th></tr></thead>
+        <tbody>
+          <tr><td>Deposits equal full sales, then one withdrawal shows up</td><td>Your processor may bill fees once a month. Record that withdrawal as fees.</td></tr>
+          <tr><td>A payout is smaller than expected</td><td>A refund, a disputed payment, or money the processor is holding back for now.</td></tr>
+          <tr><td>A fee you don't recognize</td><td>Dispute, monthly, equipment or fast-payout charges. Ask what it's for before you file it under "fees."</td></tr>
+          <tr><td>Sales are higher than your invoices</td><td>Tips or sales tax may be inside the total. Give each one its own line.</td></tr>
+          <tr><td>The gap is the same every month</td><td>One item is being left out each time. Look for a fixed monthly charge.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Don't plug the gap with a "miscellaneous" entry. A small difference can be two larger mistakes going opposite ways. If sales tax is part of your totals, see <a href="/track-sales-tax-separately-from-income" target="_blank" rel="noopener">how to keep it apart from income</a>.</p>
+
+      <h2>Disputed payments</h2>
+      <p>When a customer disputes a charge, the processor may pull the money back while it looks into it. Keep these on their own line with the customer, the date, the amount and the result. If you win, the money comes back and needs its own entry. It isn't a new sale.</p>
+
+      <h2>Why this matters at tax time</h2>
+      <p>You may get a Form 1099-K from a card processor or payment app. Its total is the gross amount. The <a href="https://www.irs.gov/businesses/what-to-do-with-form-1099-k" target="_blank" rel="noopener">IRS says</a> it isn't reduced for fees, refunds, credits, shipping or discounts. So it can be higher than what reached your bank, and that alone doesn't make it wrong.</p>
+      <p>If your books already hold gross sales, refunds and fees separately, you can explain the difference in minutes. The <a href="https://www.irs.gov/pub/irs-pdf/f1099k.pdf" target="_blank" rel="noopener">form also shows a total for each month</a>, which helps you find where a gap began. If the total itself is wrong, the IRS says to contact the company that issued the form.</p>
+      <p>Didn't get a form? You still report the income. How each item is reported on your return is a question for your tax preparer.</p>
+
+      <h2>Ten minutes at month end</h2>
+      <ul class="check">
+        <li>Download the processor's report for the month</li>
+        <li>Enter total sales, refunds and fees on separate lines</li>
+        <li>Match each payout to a bank deposit</li>
+        <li>Check that what's left is really on the way</li>
+        <li>Write a note for anything you couldn't explain</li>
+      </ul>
+      <p>This covers the card side. For the bank and card statements themselves, use our <a href="/reconcile-business-bank-and-card-statements" target="_blank" rel="noopener">reconciliation guide</a>.</p>
+
+      <div class="cta">
+        <h2>Card deposits never match your sales?</h2>
+        <p>Tell us which processor you use and which months are off. Please don't put card numbers or passwords in the form.</p>
+        <a class="btn btn-gold" href="/#start">Book my free consultation</a>
+      </div>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.irs.gov/businesses/what-to-do-with-form-1099-k" target="_blank" rel="noopener">IRS: What to do with Form 1099-K</a></li>
+        <li><a href="https://www.irs.gov/pub/irs-pdf/f1099k.pdf" target="_blank" rel="noopener">IRS: Form 1099-K, with instructions for the payee</a></li>
+      </ul>
+      <p class="fine">This is general information, not tax advice for your situation. The dollar amounts are invented examples.</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Main Street DAO LLC · Main Street Tax &amp; Accounting<br>Based in Phoenix, AZ — serving all 50 states, 100% virtually.</div>
+    <div><a href="/small-business-year-end-tax-records-checklist">Year-end tax records checklist</a><br><a href="/reconcile-business-bank-and-card-statements">How to reconcile bank and card statements</a><br><a href="/bookkeeping-cleanup-plan-months-behind">Choosing a bookkeeping cleanup plan</a><br><a href="/what-to-bring-small-business-tax-consultation">What to bring to a tax consultation</a><br><a href="/independent-contractor-recordkeeping-checklist">Independent contractor records</a><br><a href="/service-business-job-income-expenses-cash-flow">Job income and cash flow</a><br><a href="/organize-estimates-invoices-receipts-deposits">Estimates, invoices and deposits</a><br><a href="/monthly-close-packet-for-bookkeeper">Monthly packet for your bookkeeper</a><br><a href="/organize-equipment-purchase-repair-records">Equipment and repair records</a><br><a href="/track-sales-tax-separately-from-income">Sales tax vs. income</a><br><a href="/year-end-inventory-count-cost-records">Year-end inventory count</a><br><a href="/business-loan-principal-interest-fee-records">Loan principal, interest and fees</a><br><a href="/track-owner-contributions-and-draws-separately">Owner contributions and draws</a><br><a href="/#start">Book my free consultation →</a></div>
+  </div>
+</footer>
+</body>
+</html>
