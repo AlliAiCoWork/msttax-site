@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reconcile Payroll Tax Liabilities | Main Street Tax</title>
+<meta name="description" content="A one-page monthly check for payroll taxes owed: what should be left, why the books disagree, and how to match Form 941 and your W-2 totals.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://msttax.com/payroll-tax-liability-account-monthly-reconciliation">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Main Street Tax &amp; Accounting">
+<meta property="og:title" content="Why Doesn't My Payroll Tax Liability Go to Zero? A Monthly Check">
+<meta property="og:description" content="A one-page monthly check for payroll taxes owed: what should be left, why the books disagree, and how to match Form 941 and your W-2 totals.">
+<meta property="og:url" content="https://msttax.com/payroll-tax-liability-account-monthly-reconciliation">
+<meta property="og:image" content="https://msttax.com/logo-mark.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why Doesn't My Payroll Tax Liability Go to Zero? A Monthly Check",
+  "description": "A one-page monthly check for payroll taxes owed: what should be left, why the books disagree, and how to match Form 941 and your W-2 totals.",
+  "image": "https://msttax.com/logo-mark.png",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "mainEntityOfPage": "https://msttax.com/payroll-tax-liability-account-monthly-reconciliation",
+  "author": {
+    "@type": "Organization",
+    "name": "Main Street Tax & Accounting",
+    "url": "https://msttax.com/"
+  },
+  "publisher": {
+    "@id": "https://msttax.com/#organization",
+    "@type": "Organization",
+    "name": "Main Street Tax & Accounting",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://msttax.com/logo-mark.png"
+    }
+  }
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#123b2a; --green-2:#1c5a40; --cream:#faf7f0; --ink:#1a2420;
+  --gold:#c9a24b; --gold-soft:#f0e3c4; --muted:#5b6b63; --white:#ffffff;
+  --radius:14px; --shadow:0 10px 30px rgba(18,59,42,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--green);line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--green-2)}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:0;cursor:pointer;font-size:16px}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+.btn-gold{background:var(--gold);color:#20301f}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(18,59,42,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:var(--green);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .mark{width:34px;height:34px;border-radius:9px;display:block}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.nav-links a:hover{color:var(--green-2)}
+.nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:#fff}
+.nav .btn{padding:10px 20px;font-size:15px}
+@media(max-width:760px){.nav-links a:not(.btn){display:none}}
+footer{background:#0e2b1f;color:#9db8ab;padding:38px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#d8c58c;text-decoration:none}
+.wrap.nav{padding:14px 20px}
+.nav-links a[aria-current]{color:var(--green-2);font-weight:600}
+main{padding:48px 0 72px}
+article{max-width:720px;margin:0 auto}
+.crumb{font-size:14px;color:var(--muted);margin-bottom:16px}
+article h1{font-size:clamp(30px,4.6vw,44px);margin-bottom:12px}
+.by{font-size:14px;color:var(--muted);margin-bottom:28px}
+article h2{font-size:25px;margin:40px 0 12px}
+article h3{font-size:18px;margin:24px 0 8px}
+article p,article li{font-size:17px;line-height:1.7}
+article p{margin-bottom:16px}
+article ul,article ol{margin:0 0 20px;padding-left:24px}
+article li{margin-bottom:8px}
+article ul.check{list-style:none;padding-left:0}
+article ul.check li{position:relative;padding-left:32px}
+article ul.check li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border:2px solid var(--green-2);border-radius:4px;background:#fff}
+.tbl{overflow-x:auto;margin:0 0 20px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border:1px solid #dfe6e0;line-height:1.5}
+th{background:var(--gold-soft);color:var(--green)}
+td.n{text-align:right;white-space:nowrap}
+tr.sum td{font-weight:700}
+.note{background:#fff;border:1px solid rgba(18,59,42,.12);border-radius:var(--radius);padding:22px 24px;margin:28px 0}
+.note p:last-child{margin-bottom:0}
+.cta{background:var(--green);color:#eaf3ee;border-radius:20px;padding:32px 28px;margin:44px 0}
+.cta h2{color:#fff;margin:0 0 10px}
+.cta .btn{margin-top:4px}
+.fine{font-size:14.5px;color:var(--muted)}
+.fine p,article .fine{font-size:14.5px}
+@media(max-width:480px){.nav{gap:10px}.logo{font-size:16px}.nav .btn{padding:10px 14px;font-size:14px;text-align:center}}
+@media print{header,footer,.cta{display:none}body{background:#fff}main{padding:0}}
+@media(max-width:480px){.tbl th,.tbl td{padding:.5rem .4rem!important;font-size:.84rem!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><img class="mark" src="/logo-mark.svg" alt="" width="34" height="34">Main Street Tax &amp; Accounting</a>
+    <nav class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#how">How it works</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#guides" aria-current="true">Guides</a>
+      <a class="btn btn-primary" href="/#start">Free consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article>
+      <p class="crumb"><a href="/">Home</a> / <a href="/#guides">Guides</a> / Payroll tax balances</p>
+      <h1>Why Doesn't My Payroll Tax Liability Go to Zero? A Monthly Check</h1>
+      <p class="by">Published December 31, 2026 by Main Street Tax &amp; Accounting</p>
+      <p>You've run payroll all year and every tax payment went out. So why does your balance sheet say you still owe $1,280 in payroll taxes?</p>
+      <p>Usually one of two things is going on. Either you do owe part of it and the due date hasn't come yet, or a payment was recorded in the wrong place. A one-page check each month tells you which, and it takes less time than finding out in January.</p>
+
+      <h2>What this account is</h2>
+      <p>"Payroll liabilities" is a holding place for money that isn't yours. On payday, two things go in: what you held back from the employee's check, and the taxes you owe as the employer. When you send the money to the agency, it comes out.</p>
+      <p>The IRS calls the withheld part <a href="https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes-and-the-trust-fund-recovery-penalty-tfrp" target="_blank" rel="noopener">trust fund taxes, because you hold the employee's money in trust until you deposit it</a>. If it isn't paid, some people in the business can be held personally responsible. So this isn't a number to guess at or borrow from.</p>
+      <p>A balance on the last day of the month isn't wrong by itself. If November's taxes are due in December, November 30 should show them.</p>
+
+      <h2>The one-line test</h2>
+      <p>For each tax: <strong>what you owed at the start, plus what this month's payrolls added, minus what you paid, equals what you should owe now.</strong></p>
+      <p>Here's a made-up November for one employer's federal payroll taxes:</p>
+      <div class="tbl tight"><table>
+        <thead><tr><th>Federal payroll taxes</th><th class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Owed on November 1 (October's payrolls)</td><td class="n">$620</td></tr>
+          <tr><td>Held back from employees in November</td><td class="n">+ $640</td></tr>
+          <tr><td>Employer's share for November</td><td class="n">+ $320</td></tr>
+          <tr><td>Paid in November, for October</td><td class="n">&minus; $620</td></tr>
+          <tr class="sum"><td>Should owe on November 30</td><td class="n">$960</td></tr>
+          <tr><td>Balance in the books</td><td class="n">$1,280</td></tr>
+          <tr class="sum"><td>Difference</td><td class="n">$320</td></tr>
+        </tbody>
+      </table></div>
+      <p>When they opened the $620 payment, only $300 had been taken off the liability. The other $320 had been put in "payroll tax expense." But the employer's share was already recorded as an expense on payday. So the books counted that $320 twice and still showed it as owed.</p>
+      <p>The fix was to move the $320, not to pay it again.</p>
+
+      <h2>Give each tax its own line</h2>
+      <p>One lump total hides mistakes, because an extra payment to the state can cover up a missed one to the IRS. Keep at least these apart:</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Line</th><th>Who gets it</th><th>Match it to</th></tr></thead>
+        <tbody>
+          <tr><td>Federal income tax, Social Security and Medicare</td><td>IRS</td><td>Payroll tax report and deposit confirmations</td></tr>
+          <tr><td>Federal unemployment</td><td>IRS</td><td>The same reports. It has its own form and dates.</td></tr>
+          <tr><td>State income tax withheld</td><td>Your state</td><td>State account online</td></tr>
+          <tr><td>State unemployment</td><td>Your state</td><td>Quarterly wage report</td></tr>
+          <tr><td>Benefits, retirement or court-ordered deductions</td><td>The plan or agency</td><td>Their statement or invoice</td></tr>
+        </tbody>
+      </table></div>
+      <p>Your state or city may add others.</p>
+
+      <h2>Do this once a month</h2>
+      <ol>
+        <li>Print the payroll provider's tax liability report for the month.</li>
+        <li>Print the payment confirmations. Don't rely on the bank feed alone, because it won't say which tax or which period a payment was for.</li>
+        <li>Fill in the one-line test for each tax.</li>
+        <li>Compare your answer with the balance in the books on the last day of the month.</li>
+        <li>Write the due date next to anything still owed.</li>
+        <li>For any difference, open the payments first, then the payday entries.</li>
+      </ol>
+
+      <h2>What the difference is telling you</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>What you see</th><th>Look for</th></tr></thead>
+        <tbody>
+          <tr><td>Books too high by the employer's share</td><td>Payments split into expense, like the example</td></tr>
+          <tr><td>Books too high by a whole payment</td><td>The payment is sitting in "taxes" or "uncategorized"</td></tr>
+          <tr><td>A negative balance</td><td>A payment recorded twice, or paychecks recorded without the taxes</td></tr>
+          <tr><td>One line too high, another too low by the same amount</td><td>A payment put on the wrong tax</td></tr>
+          <tr><td>The same old amount every month</td><td>A leftover from before you changed provider or software</td></tr>
+          <tr><td>A few cents</td><td>Rounding. See below.</td></tr>
+          <tr><td>The books are right and the payment is missing</td><td>Call your provider or preparer today. Late deposits can bring penalties.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Don't clear an old balance with a "clean-up" entry until you know what it is. It might be a real unpaid tax.</p>
+
+      <h2>At the end of each quarter, use Form 941</h2>
+      <p>Most employers report federal income tax withheld, Social Security and Medicare on Form 941. Some small ones file once a year on Form 944 instead. Form 941 gives you a second check:</p>
+      <ul class="check">
+        <li>The tax your payrolls added this quarter agrees with total taxes on the form, once any adjustments and credits are listed</li>
+        <li>The payments you made for the quarter agree with <a href="https://www.irs.gov/instructions/i941" target="_blank" rel="noopener">line 13, total deposits</a>. That line can also include an overpayment you carried forward.</li>
+        <li>Any difference in cents is on the line for fractions of cents. The IRS explains that small gaps can come from <a href="https://www.irs.gov/publications/p15" target="_blank" rel="noopener">rounding each time you figure payroll</a>.</li>
+        <li>Anything left over matches the balance due or overpayment on the form</li>
+      </ul>
+      <p>If you find a mistake in a quarter that's already filed, don't just change your books. Ask your preparer whether the return has to be corrected too.</p>
+
+      <h2>At the end of the year</h2>
+      <p>The IRS compares your <a href="https://www.irs.gov/instructions/i941" target="_blank" rel="noopener">four Forms 941 with the totals on Form W-3</a>, which adds up your W-2s. Check income tax withheld, Social Security wages and Medicare wages before the W-2s go out. If they don't agree, you may get a letter.</p>
+      <p>Bonuses paid by hand in December are a common reason. So are paychecks that were voided after a report was printed.</p>
+
+      <h2>If a payroll company does it all</h2>
+      <p>You still want this check. The company sends the money, but <a href="https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers" target="_blank" rel="noopener">you stay responsible for the deposits and returns</a>. Ask for three things each month: the liability report, proof of each payment and copies of filed forms. Look at the payments in your own tax account now and then.</p>
+
+      <h2>What to give your bookkeeper</h2>
+      <ul class="check">
+        <li>Payroll summary for each payday</li>
+        <li>Tax liability report for the month</li>
+        <li>Every payment confirmation, with the tax and the period</li>
+        <li>Letters from any tax agency, even if they look routine</li>
+        <li>Notes on bonuses, voids and handwritten checks</li>
+      </ul>
+      <p>Keep employment tax records for <a href="https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping" target="_blank" rel="noopener">at least four years</a>. If this is your first hire, start with the <a href="/first-employee-payroll-records-setup-checklist" target="_blank" rel="noopener">first employee checklist</a>. Then add this page to your <a href="/monthly-close-packet-for-bookkeeper" target="_blank" rel="noopener">monthly packet</a>.</p>
+
+      <div class="cta">
+        <h2>Payroll balance that won't clear?</h2>
+        <p>Tell us how many employees you have, which payroll service you use and how long the balance has been there. Please don't send Social Security numbers or pay stubs here.</p>
+        <a class="btn btn-gold" href="/#start">Book my free consultation</a>
+      </div>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.irs.gov/instructions/i941" target="_blank" rel="noopener">IRS: Instructions for Form 941</a></li>
+        <li><a href="https://www.irs.gov/publications/p15" target="_blank" rel="noopener">IRS Publication 15: Employer's Tax Guide</a></li>
+        <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes-and-the-trust-fund-recovery-penalty-tfrp" target="_blank" rel="noopener">IRS: Employment taxes and the trust fund recovery penalty</a></li>
+        <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers" target="_blank" rel="noopener">IRS: Outsourcing payroll and third-party payers</a></li>
+        <li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping" target="_blank" rel="noopener">IRS: Employment tax recordkeeping</a></li>
+      </ul>
+      <p class="fine">This is general information, not tax or legal advice for your situation. The amounts are invented and aren't tax rates. Due dates and forms depend on your business and your state.</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Main Street DAO LLC · Main Street Tax &amp; Accounting<br>Based in Phoenix, AZ — serving all 50 states, 100% virtually.</div>
+    <div><a href="/small-business-year-end-tax-records-checklist">Year-end tax records checklist</a><br><a href="/reconcile-business-bank-and-card-statements">How to reconcile bank and card statements</a><br><a href="/bookkeeping-cleanup-plan-months-behind">Choosing a bookkeeping cleanup plan</a><br><a href="/what-to-bring-small-business-tax-consultation">What to bring to a tax consultation</a><br><a href="/independent-contractor-recordkeeping-checklist">Independent contractor records</a><br><a href="/service-business-job-income-expenses-cash-flow">Job income and cash flow</a><br><a href="/organize-estimates-invoices-receipts-deposits">Estimates, invoices and deposits</a><br><a href="/monthly-close-packet-for-bookkeeper">Monthly packet for your bookkeeper</a><br><a href="/organize-equipment-purchase-repair-records">Equipment and repair records</a><br><a href="/track-sales-tax-separately-from-income">Sales tax vs. income</a><br><a href="/year-end-inventory-count-cost-records">Year-end inventory count</a><br><a href="/business-loan-principal-interest-fee-records">Loan principal, interest and fees</a><br><a href="/reconcile-payment-processor-deposits-fees-refunds">Card deposits, fees and refunds</a><br><a href="/track-owner-contributions-and-draws-separately">Owner contributions and draws</a><br><a href="/business-vehicle-mileage-trip-records-tax-preparer">Vehicle mileage and trip records</a><br><a href="/track-business-software-subscriptions-cancellations">Software subscriptions and cancellations</a><br><a href="/track-business-reimbursements-employee-paid-expenses">Reimbursements and employee-paid costs</a><br><a href="/unpaid-invoices-by-age-completed-jobs-not-billed">Unpaid invoices and unbilled jobs</a><br><a href="/customer-deposits-advance-payments-by-job-log">Customer deposits by job</a><br><a href="/contractor-payment-summary-by-payment-method-year-end">Contractor payment summary</a><br><a href="/first-employee-payroll-records-setup-checklist">First employee records</a><br><a href="/switch-bookkeepers-handoff-records-access">Switching bookkeepers</a><br><a href="/customer-credits-overpayments-refunds-bookkeeping">Customer credits and refunds</a><br><a href="/#start">Book my free consultation →</a></div>
+  </div>
+</footer>
+</body>
+</html>
